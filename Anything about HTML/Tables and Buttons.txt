@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tables and buttons</title>
+</head>
+<body>
+
+  <h2>Store Hours</h2>
+  <table border="1" style="background-color: black;">
+    <tr align="center" style="background-color: lightblue;">
+      <th>Sunday</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednsday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+      <th>Saturday</th>
+    </tr>
+    <tr align="center" style="background-color: aliceblue;">
+      <td>Closed</td>
+      <td>9-5</td>
+      <td>9-5</td>
+      <td>9-5</td>
+      <td>9-5</td>
+      <td>9-5</td>
+      <td>10-2</td>
+    </tr>
+  </table>
+  <br><br>
+  <a href="https://google.com" target="_blank">
+  <button style="font-size: 25px; background-color: bisque; border-radius: 25px;">Click Me</button>
+  </a>
+</body>
+</html>

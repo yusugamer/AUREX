@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Headers and Footers</title>
+</head>
+<body>
+
+  <header style="background-color: aqua;">
+   <h1>Wassup Homies</h1>
+   <a href="">Home</a>
+   <a href="">About Us</a>
+   <a href="">Products</a>
+   <a href="">Contact Us</a>
+   <hr>
+  </header>
+
+  <main>
+   <h4>Check out this view!</h4>
+   <image src="myBackground.jpg" alt="New York" width="500" height="400">
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni, aperiam veritatis natus iusto similique nobis quas vero, in esse doloremque facilis sequi itaque sapiente, aliquam placeat et quam vitae minima.</p>
+  </main>
+
+  <footer style="background-color: aqua;">
+    <hr>
+    Author: Janabi <br>
+    &copy; copyright reserved <br>
+    <small><a href="mailto:janabi@fake.com">janabi@fake.com</a></small>
+  </footer>
+  
+</body>
+</html>

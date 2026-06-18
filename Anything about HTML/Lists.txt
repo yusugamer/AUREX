@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Types of Lists</title>
+</head>
+<body>
+
+   <!--Unorderd List-->
+
+  <h4>Groceries</h4>
+  <ul>
+    <li>Milk</li>
+    <li>Eggs</li>
+    <li>Bread</li>
+    <li>Coffee suplies</li>
+    <ul>
+      <li>Coffee beans</li>
+      <li>Cream</li>
+      <li>Sugar</li>
+    </ul>
+  </ul>
+
+   <!--Orderd List-->
+
+   <h4>To Do List</h4>
+   <ol>
+    <li>Pray Fajr</li>
+    <li>Go to School</li>
+    <li>Go to the library</li>
+    <li>Sleep</li>
+   </ol>
+
+   <!--Description List (the "u" and "b" r not included i just felt like adding them :)-->
+
+   <h4>Wild Animals</h4>
+   <dl>
+    <dt><u><b>Lion:</b></u></dt>
+    <dd>A large, social, tawny-colored cat native to Africa and India, known for the male's distinct, thick mane</dd>
+
+    <dt><u><b>Tiger:</b></u></dt>
+    <dd>A large, carnivorous Asian cat of the family Felidae, known for its tawny-orange coat with black vertical stripes.</dd>
+    
+    <dt><u><b>Cheetah:</b></u></dt>
+    <dd>A large, spotted, long-legged feline native to Africa and southwest Asia, renowned as the world's fastest land animal.</dd>
+
+   </dl>
+  
+</body>
+</html>
